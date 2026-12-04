@@ -3,6 +3,10 @@ title: Семейство продуктов Aspose.SVG
 additionalTitle: Справочник по API Asposes
 description: Aspose.SVG API предоставляет широкий спектр функций для обработки и рендеринга документов SVG. Вы можете получить все функции (программно), которые требуются в редакторе svg. 
 type: docs
+layout: family
+family: svg
+family_translated: [net]
+family_english: ["net/aspose.svg.builder", "net/aspose.svg.builder/pathbuilder", "net/aspose.svg.builder/svgbuilderextensions"]
 weight: 10
 url: /ru/
 lastmod: "2020-12-15"

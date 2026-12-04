@@ -3,6 +3,10 @@ title: ائلة منتجات Aspose.SVG
 additionalTitle: مراجع Aspose API
 description: Aspose.SVG APIs توفر مجموعة واسعة من الميزات لمعالجة وتقديم مستندات SVG. يمكنك الحصول على جميع الميزات (برمجيًا) المطلوبة في محرر svg.
 type: docs
+layout: family
+family: svg
+family_translated: [net]
+family_english: ["net/aspose.svg.builder", "net/aspose.svg.builder/pathbuilder", "net/aspose.svg.builder/svgbuilderextensions"]
 weight: 10
 url: /ar/
 lastmod: "2022-09-16"

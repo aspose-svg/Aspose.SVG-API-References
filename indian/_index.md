@@ -3,6 +3,10 @@ title: Aspose.SVG उत्पाद परिवार
 additionalTitle: Aspose एपीआई संदर्भ
 description: Aspose.SVG APIs SVG दस्तावेजों के प्रसंस्करण और प्रतिपादन के लिए कई प्रकार की सुविधाएँ प्रदान करता है। आप सभी सुविधाएं (प्रोग्रामिक रूप से) प्राप्त कर सकते हैं जो एक एसवीजी संपादक में आवश्यक हैं।
 type: docs
+layout: family
+family: svg
+family_translated: [net]
+family_english: ["net/aspose.svg.builder", "net/aspose.svg.builder/pathbuilder", "net/aspose.svg.builder/svgbuilderextensions"]
 weight: 10
 url: /hi/
 ---

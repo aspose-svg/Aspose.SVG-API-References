@@ -3,6 +3,10 @@ title: Aspose.SVG Ürün Ailesi
 additionalTitle: Aspose API Referansları
 description: Aspose.SVG API'leri, SVG belgelerinin işlenmesi ve oluşturulması için çok çeşitli özellikler sunar. Bir svg düzenleyicide gerekli olan tüm özellikleri (programlı olarak) alabilirsiniz.
 type: docs
+layout: family
+family: svg
+family_translated: [net]
+family_english: ["net/aspose.svg.builder", "net/aspose.svg.builder/pathbuilder", "net/aspose.svg.builder/svgbuilderextensions"]
 weight: 10
 url: /tr/
 lastmod: "2022-09-16"

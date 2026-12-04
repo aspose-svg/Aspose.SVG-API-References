@@ -3,6 +3,10 @@ title: Aspose.SVG produktfamilj
 additionalTitle: Aspose API-referenser
 description: Aspose.SVG API:er tillhandahåller ett brett utbud av funktioner för bearbetning och rendering av SVG-dokument. Du kan få alla funktioner (programmässigt) som krävs i en svg-redigerare.
 type: docs
+layout: family
+family: svg
+family_translated: [net]
+family_english: ["net/aspose.svg.builder", "net/aspose.svg.builder/pathbuilder", "net/aspose.svg.builder/svgbuilderextensions"]
 weight: 10
 url: /sv/
 lastmod: "2022-09-15"

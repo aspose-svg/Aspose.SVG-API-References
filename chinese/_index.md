@@ -3,6 +3,10 @@ title: Aspose.SVG 产品系列
 additionalTitle: Aspose API 参考
 description: Aspose.SVG API 为处理和渲染 SVG 文档提供了广泛的功能。 您可以获得 svg 编辑器中所需的所有功能（以编程方式）。 
 type: docs
+layout: family
+family: svg
+family_translated: [net]
+family_english: ["net/aspose.svg.builder", "net/aspose.svg.builder/pathbuilder", "net/aspose.svg.builder/svgbuilderextensions"]
 weight: 10
 url: /zh/
 lastmod: "2020-12-15"

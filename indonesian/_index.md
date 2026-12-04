@@ -3,6 +3,10 @@ title: Keluarga Produk Aspose.SVG
 additionalTitle: Aspose Referensi API
 description: API Aspose.SVG menyediakan berbagai fitur untuk pemrosesan dan rendering dokumen SVG. Anda bisa mendapatkan semua fitur (secara terprogram) yang diperlukan dalam editor svg.
 type: docs
+layout: family
+family: svg
+family_translated: [net]
+family_english: ["net/aspose.svg.builder", "net/aspose.svg.builder/pathbuilder", "net/aspose.svg.builder/svgbuilderextensions"]
 weight: 10
 url: /id/
 ---
