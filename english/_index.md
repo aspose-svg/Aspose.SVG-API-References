@@ -3,6 +3,8 @@ title: Aspose.SVG Product Family
 additionalTitle: Aspose API References
 description: Aspose.SVG APIs provides a wide range of features for processing and rendering of SVG documents. You can get all features (programmitically) which are required in an svg editor. 
 type: docs
+layout: family
+family: svg
 weight: 10
 url: /
 lastmod: "2020-12-15"
